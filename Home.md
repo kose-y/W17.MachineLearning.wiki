@@ -4,7 +4,7 @@
 
 [![GPL Licence](https://badges.frapsoft.com/os/gpl/gpl.svg?v=103)](https://opensource.org/licenses/GPL-3.0/)
 <img src="https://img.shields.io/badge/Python-_2.7,_3.*-brightgreen.svg">
-[![Binder](https://mybinder.org/badge.svg)](https://mybinder.org/v2/gh/kose-y/W17.MachineLearning/main)
+[![Binder](https://mybinder.org/badge.svg)](https://mybinder.org/v2/gh/kose-y/W17.MachineLearning/main?urlpath=tree/)
 
 <br />
 <br />
