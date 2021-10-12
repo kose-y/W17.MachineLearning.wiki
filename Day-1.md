@@ -6,7 +6,7 @@
 
 
 
-<img src="../GoalFigure.png" width="600"/>
+<img src="../raw/main/materials/GoalFigure.png" width="600"/>
 
 
 
