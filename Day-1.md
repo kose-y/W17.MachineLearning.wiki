@@ -4,17 +4,13 @@
 
 ### Introduction, Python review and Jupyter notebooks
 
-- Slides are available [here](https://drive.google.com/file/d/12FTwaXU8m_H6SXbeY2gmq0WLVceaXtOJ/view?usp=sharing)
+
 
 <img src="../GoalFigure.png" width="600"/>
 
 
-<a href="https://drive.google.com/file/d/12FTwaXU8m_H6SXbeY2gmq0WLVceaXtOJ/view?usp=sharing"><img src="../raw/main/materials/day_1/day1_thumbnailr.png" width=150px /></a>  
 
-- The video is available [here](https://www.youtube.com/watch?v=7Iy1BylhlSE)
 
-<a href="https://www.youtube.com/watch?v=7Iy1BylhlSE"><img src="
-https://img.youtube.com/vi/7Iy1BylhlSE/2.jpg" width=150px /></a>  
 
 
 
