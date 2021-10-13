@@ -5,15 +5,6 @@
 ### Classification, performance and cross-validation
 
 
-- Slides are available [here](https://drive.google.com/file/d/1qKNwowukfbEU-EPk6iizUqnIobbJv8Vy/view?usp=sharing).
-
-<a href="https://drive.google.com/file/d/1qKNwowukfbEU-EPk6iizUqnIobbJv8Vy/view?usp=sharing"><img src="../raw/main/materials/day_2/day2_thumbnail.png" width=150px /></a>
-
-- The video is available [here](https://www.youtube.com/watch?v=7Iy1BylhlSE)
-
-<a href="https://www.youtube.com/watch?v=6bxlABMc-10"><img src="
-https://img.youtube.com/vi/6bxlABMc-10/2.jpg" width=150px /></a>  
-
 
 <br />
 
